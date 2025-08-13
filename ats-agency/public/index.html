@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ATS Agency</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>ATS for Recruitment Agency</h1>
+      <nav>
+        <button data-tab="jobs" class="active">Jobs</button>
+        <button data-tab="candidates">Candidates</button>
+        <button data-tab="applications">Applications</button>
+        <button data-tab="notes">Notes</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="jobs" class="tab active">
+        <h2>Jobs</h2>
+        <form id="job-form" class="form-grid">
+          <input name="title" placeholder="Title" required />
+          <input name="company" placeholder="Company" />
+          <input name="location" placeholder="Location" />
+          <select name="status">
+            <option value="open">open</option>
+            <option value="closed">closed</option>
+          </select>
+          <textarea name="description" placeholder="Description"></textarea>
+          <button type="submit">Create Job</button>
+        </form>
+        <div id="jobs-list" class="list"></div>
+      </section>
+
+      <section id="candidates" class="tab">
+        <h2>Candidates</h2>
+        <form id="candidate-form" class="form-grid">
+          <input name="firstName" placeholder="First Name" required />
+          <input name="lastName" placeholder="Last Name" required />
+          <input name="email" type="email" placeholder="Email" />
+          <input name="phone" placeholder="Phone" />
+          <input name="skills" placeholder="Skills (comma separated)" />
+          <input name="resumeUrl" placeholder="Resume URL" />
+          <button type="submit">Create Candidate</button>
+        </form>
+        <div id="candidates-list" class="list"></div>
+      </section>
+
+      <section id="applications" class="tab">
+        <h2>Applications</h2>
+        <form id="application-form" class="form-grid">
+          <input name="candidateId" placeholder="Candidate ID" required />
+          <input name="jobId" placeholder="Job ID" required />
+          <select name="stage">
+            <option value="applied">applied</option>
+            <option value="screen">screen</option>
+            <option value="interview">interview</option>
+            <option value="offer">offer</option>
+            <option value="hired">hired</option>
+            <option value="rejected">rejected</option>
+          </select>
+          <input name="source" placeholder="Source" />
+          <button type="submit">Create Application</button>
+        </form>
+        <div id="applications-list" class="list"></div>
+      </section>
+
+      <section id="notes" class="tab">
+        <h2>Notes</h2>
+        <form id="note-form" class="form-grid">
+          <input name="subjectType" placeholder="Subject Type (job|candidate|application)" required />
+          <input name="subjectId" placeholder="Subject ID" required />
+          <input name="author" placeholder="Author" />
+          <textarea name="content" placeholder="Content" required></textarea>
+          <button type="submit">Add Note</button>
+        </form>
+        <div id="notes-list" class="list"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Local file-based ATS. Data stored in `data/*.json`.</p>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

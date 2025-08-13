@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "firstName": "Jane",
+    "lastName": "Doe",
+    "email": "jane@example.com",
+    "phone": "+1 555 0100",
+    "skills": [
+      "Sales",
+      "CRM"
+    ],
+    "resumeUrl": "https://example.com/jane.pdf",
+    "createdAt": "2025-08-13T14:19:56.357Z",
+    "updatedAt": "2025-08-13T14:19:56.357Z"
+  }
+]
